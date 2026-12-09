@@ -19,6 +19,8 @@ software vendor.
 
 **Bring your own AI. Bring your own systems. Keep control of your data.**
 
+[Built by Rubin James](https://rubinjames.com/work/open-coworking-skills)
+
 ## The problem this solves
 
 Coworking operators already have the data — leads in a CRM, memberships in
